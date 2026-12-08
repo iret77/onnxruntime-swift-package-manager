@@ -1,3 +1,22 @@
+# Temporary mirror for NexGenVideo
+
+**Not affiliated with Microsoft.** This is a temporary mirror of Microsoft's
+`onnxruntime-swift-package-manager` (MIT License, see `LICENSE`) at version 1.24.2. NexGenVideo uses it while
+the official repository returns 404 and `download.onnxruntime.ai` serves a certificate for another host name.
+Once Microsoft's official package works again, NexGenVideo switches back and this repository is deleted.
+
+- History: Microsoft's own, unchanged, up to commit `b7fb7f7dea8a2469e6335d95a61b8f36d0dc83b2`
+  ("Update ORT to 1.24.2 (#43)", 2026-02-25, tree `59178cede37305e8725fd09d5907d872a55004f1`).
+- One commit on top changes only the two `binaryTarget` URLs in `Package.swift` to this repository's release
+  `1.24.2-ngv.1`. The checksums are Microsoft's, unchanged, and SwiftPM verifies them on every resolve:
+  - `pod-archive-onnxruntime-c-1.24.2.zip`: `f7100a992d2a8135168c8afd831e6a58b465349101982aa58b3e11d36e600b54`
+  - `pod-archive-onnxruntime-extensions-c-0.13.0.zip`: `346522d1171d4c99cb0908fa8e4e9330a4a6aad39cd83ce36eb654437b33e6b5`
+- This commit adds this notice.
+
+The original README follows.
+
+---
+
 # Swift Package Manager for ONNX Runtime
 
 A light-weight repository for providing [Swift Package Manager (SPM)](https://www.swift.org/package-manager/) support for [ONNXRuntime](https://github.com/microsoft/onnxruntime). The ONNX Runtime native package is included as a binary dependency of the SPM package.
